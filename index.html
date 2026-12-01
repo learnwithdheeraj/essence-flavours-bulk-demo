@@ -3,29 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Essence &amp; Flavours — Custom Bulk Bakes Demo</title>
+  <title>Essence &amp; Flavours — Custom Bulk Bakes</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     .font-serif-editorial { font-family: Georgia, 'Times New Roman', serif; }
     .font-sans-clean { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
-    .chip-active {
-      background-color: #2C221E !important;
-      color: #FAF6F0 !important;
-      border-color: #2C221E !important;
-    }
-    .chip-active-gold {
-      background-color: #B08D57 !important;
-      color: #FFFFFF !important;
-      border-color: #B08D57 !important;
-    }
   </style>
 </head>
 <body class="bg-[#FAF6F0] text-[#2C221E] font-sans-clean antialiased selection:bg-[#B08D57]/20">
-
-  <!-- Demo Banner -->
-  <div class="bg-[#2C221E] text-[#F2E9DC] text-xs py-2 px-4 text-center">
-    Interactive UX Demo · <span class="text-[#D9BC8C] font-medium">Placeholder phone (+91 98765 43210) &amp; Bengaluru delivery used</span> · Click any segment, menu row, or preference chip to see the Guided WhatsApp &amp; Form flow live.
-  </div>
 
   <!-- Sticky Header -->
   <header class="sticky top-0 z-40 bg-[#FAF6F0]/95 backdrop-blur border-b border-[#E6DAC8]">
@@ -43,13 +28,13 @@
       <nav class="hidden md:flex items-center gap-7 text-sm text-[#5C4D44]">
         <a href="#segments" class="hover:text-[#2C221E] transition">Who We Bake For</a>
         <a href="#process" class="hover:text-[#2C221E] transition">How It Works</a>
-        <a href="#menu" class="hover:text-[#2C221E] transition">Bulk Menu</a>
-        <a href="#enquire" class="hover:text-[#2C221E] transition">Enquire</a>
+        <a href="#contact" class="hover:text-[#2C221E] transition">Contact</a>
       </nav>
 
-      <a href="#enquire" class="inline-flex items-center gap-1.5 bg-[#B08D57] hover:bg-[#9A7844] text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-full transition shadow-sm shrink-0">
-        Plan Bulk Order
-      </a>
+      <button type="button" onclick="openDirectWhatsApp()" class="inline-flex items-center gap-1.5 bg-[#1E7E45] hover:bg-[#176537] text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-full transition shadow-sm shrink-0">
+        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Z"/></svg>
+        WhatsApp Us
+      </button>
     </div>
   </header>
 
@@ -68,61 +53,59 @@
           </h1>
 
           <p class="text-base sm:text-lg text-[#5C4D44] leading-relaxed max-w-xl">
-            From corporate gifting and milestone celebrations to weekly cafe supply — we talk through your ingredients, dietary needs, and packaging so every box feels unmistakably yours.
+            From corporate gifting and milestone celebrations to cafe partnerships — we talk through your ingredients, dietary needs, and packaging so every box feels unmistakably yours.
           </p>
 
+          <!-- Clean Scope Pills: Any Event · 10 - 1,000+ Units -->
+          <div class="flex flex-wrap items-center gap-2.5 text-xs font-medium text-[#5C4D44]">
+            <span class="px-3.5 py-1.5 rounded-full bg-white border border-[#E2D3BC]">Occasion: <strong class="text-[#2C221E]">Any Event</strong></span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white border border-[#E2D3BC]">Quantity: <strong class="text-[#2C221E]">10 – 1,000+ Units</strong></span>
+          </div>
+
           <div class="flex flex-wrap items-center gap-3 pt-1">
-            <a href="#enquire" class="inline-flex items-center justify-center gap-2 bg-[#2C221E] hover:bg-[#41332D] text-[#FAF6F0] text-sm font-medium px-6 py-3.5 rounded-full transition shadow-sm">
-              Start 30-Sec Custom Enquiry
-              <span aria-hidden="true">→</span>
-            </a>
-            <button type="button" onclick="openDirectWhatsApp()" class="inline-flex items-center justify-center gap-2 bg-[#1E7E45] hover:bg-[#176537] text-white text-sm font-medium px-6 py-3.5 rounded-full transition shadow-sm">
+            <button type="button" onclick="openDirectWhatsApp()" class="inline-flex items-center justify-center gap-2 bg-[#1E7E45] hover:bg-[#176537] text-white text-sm font-medium px-7 py-3.5 rounded-full transition shadow-sm">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
               Chat on WhatsApp
             </button>
           </div>
 
-          <p class="text-xs text-[#7A685B]">
-            Direct to our Head Baker · Typical reply within <strong class="text-[#2C221E]">2 hours</strong> (10 AM – 8 PM IST, Bengaluru)
-          </p>
-
           <!-- Trust Micro-Bar -->
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3 border-t border-[#E6DAC8] text-xs text-[#5C4D44]">
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-[#E6DAC8] text-xs text-[#5C4D44]">
             <div class="flex items-center gap-1.5"><span class="text-[#B08D57]">✓</span> 100% Eggless</div>
             <div class="flex items-center gap-1.5"><span class="text-[#B08D57]">✓</span> FSSAI Registered</div>
-            <div class="flex items-center gap-1.5"><span class="text-[#B08D57]">✓</span> Millet / Jaggery Swaps</div>
-            <div class="flex items-center gap-1.5"><span class="text-[#B08D57]">✓</span> GST Corporate Billing</div>
+            <div class="flex items-center gap-1.5"><span class="text-[#B08D57]">✓</span> Custom Ingredients</div>
+            <div class="flex items-center gap-1.5"><span class="text-[#B08D57]">✓</span> 10 – 1,000+ Units</div>
           </div>
         </div>
 
-        <!-- Editorial 2x2 Artisan Showcase Grid -->
+        <!-- Editorial 2x2 Artisan Showcase Grid (Clean, Uncluttered) -->
         <div class="md:col-span-5 grid grid-cols-2 gap-3.5">
           <div class="rounded-2xl bg-gradient-to-br from-[#EFE4D4] to-[#DFCCA9] p-5 aspect-square flex flex-col justify-between border border-[#E2D3BC] shadow-sm">
             <span class="text-[11px] uppercase tracking-wider text-[#7A5E35] font-medium">Signature</span>
             <div>
               <div class="font-serif-editorial text-xl text-[#2C221E] leading-snug">Fudgy Brownie Hampers</div>
-              <div class="text-xs text-[#5C4D44] mt-1">Kunafa · Biscoff · Hazelnut</div>
+              <div class="text-xs text-[#5C4D44] mt-1">Rich, scratch-baked classics</div>
             </div>
           </div>
           <div class="rounded-2xl bg-gradient-to-br from-[#F7F1E7] to-[#EAE0CF] p-5 aspect-square flex flex-col justify-between border border-[#E2D3BC] shadow-sm">
             <span class="text-[11px] uppercase tracking-wider text-[#7A5E35] font-medium">Wholesome</span>
             <div>
               <div class="font-serif-editorial text-xl text-[#2C221E] leading-snug">Millet &amp; Whole Wheat</div>
-              <div class="text-xs text-[#5C4D44] mt-1">Jaggery · Almond Florentines</div>
+              <div class="text-xs text-[#5C4D44] mt-1">Custom wholesome bakes</div>
             </div>
           </div>
           <div class="rounded-2xl bg-gradient-to-br from-[#F7F1E7] to-[#EAE0CF] p-5 aspect-square flex flex-col justify-between border border-[#E2D3BC] shadow-sm">
             <span class="text-[11px] uppercase tracking-wider text-[#7A5E35] font-medium">Celebrations</span>
             <div>
               <div class="font-serif-editorial text-xl text-[#2C221E] leading-snug">Layered Jar Cakes</div>
-              <div class="text-xs text-[#5C4D44] mt-1">Truffle · Red Velvet · Berry</div>
+              <div class="text-xs text-[#5C4D44] mt-1">Fresh, celebration-ready jars</div>
             </div>
           </div>
           <div class="rounded-2xl bg-gradient-to-br from-[#2C221E] to-[#46362F] text-[#FAF6F0] p-5 aspect-square flex flex-col justify-between border border-[#B08D57]/40 shadow-sm">
             <span class="text-[11px] uppercase tracking-wider text-[#D9BC8C] font-medium">Customised</span>
             <div>
-              <div class="font-serif-editorial text-xl leading-snug">Branded Gift Boxes</div>
-              <div class="text-xs text-[#D8CBB9] mt-1">Ribbons · Logo Sleeves · Notes</div>
+              <div class="font-serif-editorial text-xl leading-snug">Custom Gift Boxes</div>
+              <div class="text-xs text-[#D8CBB9] mt-1">Ribbons · Personalised Notes</div>
             </div>
           </div>
         </div>
@@ -134,49 +117,42 @@
       <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-12">
         <div>
           <div class="text-center max-w-2xl mx-auto mb-8">
-            <p class="text-xs uppercase tracking-[0.2em] text-[#9A7844] font-medium">Tailored To Your Occasion</p>
+            <p class="text-xs uppercase tracking-[0.2em] text-[#9A7844] font-medium">Any Event · 10 to 1,000+ Units</p>
             <h2 class="font-serif-editorial text-3xl text-[#2C221E] mt-1">Who We Bake For</h2>
-            <p class="text-sm text-[#6B5B53] mt-2">Tap any card below to pre-select your occasion in the enquiry builder.</p>
           </div>
 
           <div class="grid sm:grid-cols-3 gap-5">
-            <button type="button" onclick="selectOccasionAndScroll('Corporate Gifting')" class="text-left group bg-[#FAF6F0] hover:bg-white rounded-2xl p-6 border border-[#E2D3BC] hover:border-[#B08D57] transition shadow-sm">
+            <div class="bg-[#FAF6F0] rounded-2xl p-6 border border-[#E2D3BC] shadow-sm">
               <div class="w-10 h-10 rounded-xl bg-[#F2E9DC] text-[#9A7844] flex items-center justify-center mb-4">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
               </div>
               <h3 class="font-serif-editorial text-xl text-[#2C221E]">Corporate Gifting</h3>
-              <p class="text-sm text-[#6B5B53] mt-2 leading-relaxed">Onboarding kits, client hampers, townhalls &amp; Diwali boxes with custom logo sleeves and GST invoicing.</p>
-              <span class="inline-block mt-4 text-xs font-medium text-[#9A7844] group-hover:translate-x-0.5 transition">Start Corporate Brief →</span>
-            </button>
+              <p class="text-sm text-[#6B5B53] mt-2 leading-relaxed">Onboarding kits, client hampers, townhalls &amp; festive boxes with custom ribbons and personalised notes.</p>
+            </div>
 
-            <button type="button" onclick="selectOccasionAndScroll('Party / Celebration')" class="text-left group bg-[#FAF6F0] hover:bg-white rounded-2xl p-6 border border-[#E2D3BC] hover:border-[#B08D57] transition shadow-sm">
+            <div class="bg-[#FAF6F0] rounded-2xl p-6 border border-[#E2D3BC] shadow-sm">
               <div class="w-10 h-10 rounded-xl bg-[#F2E9DC] text-[#9A7844] flex items-center justify-center mb-4">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364-6.364l-1.414 1.414M7.05 16.95l-1.414 1.414m12.728 0l-1.414-1.414M7.05 7.05L5.636 5.636"/></svg>
               </div>
               <h3 class="font-serif-editorial text-xl text-[#2C221E]">Parties &amp; Celebrations</h3>
               <p class="text-sm text-[#6B5B53] mt-2 leading-relaxed">Birthdays, baby showers, weddings &amp; return favours — kid-friendly, low-sugar, or nut-free on request.</p>
-              <span class="inline-block mt-4 text-xs font-medium text-[#9A7844] group-hover:translate-x-0.5 transition">Start Party Brief →</span>
-            </button>
+            </div>
 
-            <button type="button" onclick="selectOccasionAndScroll('Cafe / B2B Supply')" class="text-left group bg-[#FAF6F0] hover:bg-white rounded-2xl p-6 border border-[#E2D3BC] hover:border-[#B08D57] transition shadow-sm">
+            <div class="bg-[#FAF6F0] rounded-2xl p-6 border border-[#E2D3BC] shadow-sm">
               <div class="w-10 h-10 rounded-xl bg-[#F2E9DC] text-[#9A7844] flex items-center justify-center mb-4">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8zm4-5v3m4-3v3m4-3v3"/></svg>
               </div>
               <h3 class="font-serif-editorial text-xl text-[#2C221E]">Cafes &amp; Partnerships</h3>
               <p class="text-sm text-[#6B5B53] mt-2 leading-relaxed">Consistent, small-batch eggless brownies, cookies &amp; dessert jars supplied fresh on a recurring schedule.</p>
-              <span class="inline-block mt-4 text-xs font-medium text-[#9A7844] group-hover:translate-x-0.5 transition">Request Sample Box →</span>
-            </button>
+            </div>
           </div>
         </div>
 
-        <!-- Upgraded Corporate & Bulk Benefits (Replacing Heavy Brown/White Blocks) -->
+        <!-- Upgraded Bulk Benefits -->
         <div class="bg-[#FAF6F0] rounded-2xl border border-[#E2D3BC] p-6 sm:p-8">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-6 border-b border-[#EAE0CF]">
-            <div>
-              <p class="text-xs uppercase tracking-[0.2em] text-[#9A7844] font-medium">The Essence &amp; Flavours Promise</p>
-              <h3 class="font-serif-editorial text-2xl text-[#2C221E] mt-1">Why Bulk Clients Partner With Us</h3>
-            </div>
-            <span class="text-xs text-[#7A685B]">Sample tasting boxes available for 100+ unit orders</span>
+          <div class="pb-6 border-b border-[#EAE0CF]">
+            <p class="text-xs uppercase tracking-[0.2em] text-[#9A7844] font-medium">The Essence &amp; Flavours Promise</p>
+            <h3 class="font-serif-editorial text-2xl text-[#2C221E] mt-1">Why Bulk Clients Partner With Us</h3>
           </div>
 
           <div class="grid sm:grid-cols-3 gap-6 pt-6">
@@ -186,7 +162,7 @@
               </div>
               <div>
                 <h4 class="font-medium text-sm text-[#2C221E]">Tiered Volume Pricing</h4>
-                <p class="text-xs text-[#6B5B53] mt-1 leading-relaxed">Transparent bulk slabs with better per-box pricing as your quantity grows.</p>
+                <p class="text-xs text-[#6B5B53] mt-1 leading-relaxed">Transparent bulk pricing for orders from 10 to 1,000+ units as your quantity scales.</p>
               </div>
             </div>
 
@@ -195,8 +171,8 @@
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
               </div>
               <div>
-                <h4 class="font-medium text-sm text-[#2C221E]">Bespoke Ingredients &amp; Tasting</h4>
-                <p class="text-xs text-[#6B5B53] mt-1 leading-relaxed">Talk directly with the baker to customise flours (whole wheat, millet), sweeteners (jaggery), allergens &amp; flavours.</p>
+                <h4 class="font-medium text-sm text-[#2C221E]">Bespoke Ingredients</h4>
+                <p class="text-xs text-[#6B5B53] mt-1 leading-relaxed">Talk directly with us to customise flours (whole wheat, millet), sweetness, allergens &amp; flavours.</p>
               </div>
             </div>
 
@@ -205,8 +181,8 @@
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a2 2 0 1 1 2 2h-2zm0 0V5.5A2.5 2.5 0 1 0 9.5 8H12zm-7 4h14M5 12a2 2 0 1 1 0-4h14a2 2 0 1 1 0 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>
               </div>
               <div>
-                <h4 class="font-medium text-sm text-[#2C221E]">Custom Branded Packaging</h4>
-                <p class="text-xs text-[#6B5B53] mt-1 leading-relaxed">Gift-ready kraft or luxury boxes with your brand ribbon, logo sleeve, and custom message card.</p>
+                <h4 class="font-medium text-sm text-[#2C221E]">Customised Packaging</h4>
+                <p class="text-xs text-[#6B5B53] mt-1 leading-relaxed">Gift-ready kraft or luxury boxes with custom ribbons and personalised message cards.</p>
               </div>
             </div>
           </div>
@@ -222,17 +198,17 @@
       </div>
 
       <div class="grid sm:grid-cols-3 gap-6">
-        <div class="relative bg-white rounded-2xl p-6 border border-[#EAE0CF]">
+        <div class="bg-white rounded-2xl p-6 border border-[#EAE0CF]">
           <div class="font-serif-editorial text-3xl text-[#D0B282] mb-2">01</div>
-          <h3 class="font-medium text-[#2C221E]">Share Your 30-Sec Brief</h3>
-          <p class="text-sm text-[#6B5B53] mt-1.5 leading-relaxed">Tap your occasion, rough count &amp; ingredient preferences below — continue on WhatsApp or submit the form.</p>
+          <h3 class="font-medium text-[#2C221E]">Message Us on WhatsApp</h3>
+          <p class="text-sm text-[#6B5B53] mt-1.5 leading-relaxed">Share your event date, rough quantity (10 – 1,000+ units), and any dietary or ingredient preferences.</p>
         </div>
-        <div class="relative bg-white rounded-2xl p-6 border border-[#EAE0CF]">
+        <div class="bg-white rounded-2xl p-6 border border-[#EAE0CF]">
           <div class="font-serif-editorial text-3xl text-[#D0B282] mb-2">02</div>
-          <h3 class="font-medium text-[#2C221E]">Ingredient &amp; Quote Consult</h3>
-          <p class="text-sm text-[#6B5B53] mt-1.5 leading-relaxed">Within 2 hours, we align on flavours, dietary swaps, packaging &amp; clear volume pricing (tasting box optional).</p>
+          <h3 class="font-medium text-[#2C221E]">Talk Through Ingredients &amp; Customise</h3>
+          <p class="text-sm text-[#6B5B53] mt-1.5 leading-relaxed">We personally walk through flavours, ingredient swaps, packaging, and transparent bulk pricing with you.</p>
         </div>
-        <div class="relative bg-white rounded-2xl p-6 border border-[#EAE0CF]">
+        <div class="bg-white rounded-2xl p-6 border border-[#EAE0CF]">
           <div class="font-serif-editorial text-3xl text-[#D0B282] mb-2">03</div>
           <h3 class="font-medium text-[#2C221E]">Baked Fresh &amp; Delivered</h3>
           <p class="text-sm text-[#6B5B53] mt-1.5 leading-relaxed">Scratch-baked 100% eggless close to your event time and delivered fresh, gift-ready, and on schedule.</p>
@@ -240,184 +216,29 @@
       </div>
 
       <div class="mt-6 rounded-xl bg-[#F4EDE2] border border-[#E2D3BC] px-4 py-3 text-center text-xs sm:text-sm text-[#5C4D44]">
-        <strong class="text-[#2C221E]">Recommended Lead Time:</strong> Please enquire <strong>3–5 days</strong> in advance (<strong>7–10 days</strong> for 100+ branded corporate hampers).
+        <strong class="text-[#2C221E]">Recommended Lead Time:</strong> Please enquire <strong>3–5 days</strong> in advance (<strong>7–10 days</strong> for 100+ custom hampers).
       </div>
     </section>
 
-    <!-- Actionable Bulk Menu & MOQs -->
-    <section id="menu" class="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
-        <div>
-          <p class="text-xs uppercase tracking-[0.2em] text-[#9A7844] font-medium">100% Eggless · Customisable</p>
-          <h2 class="font-serif-editorial text-3xl text-[#2C221E] mt-1">Our Bulk Menu &amp; MOQs</h2>
+    <!-- Clean Direct WhatsApp Contact Band -->
+    <section id="contact" class="bg-[#EFE6D8] border-t border-[#DFD1BC] py-14 md:py-18">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center space-y-5">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#FAF6F0] border border-[#DFD1BC] text-xs font-medium text-[#7A5E35]">
+          Any Event · 10 – 1,000+ Units
         </div>
-        <button type="button" onclick="showToast('Demo: Full Bulk PDF Catalog download triggered (attach your Drive PDF link here).')" class="inline-flex items-center gap-2 self-start sm:self-auto px-4 py-2 rounded-full bg-white border border-[#D8C7AE] hover:border-[#B08D57] text-xs font-medium text-[#2C221E] transition shadow-sm">
-          <svg class="w-4 h-4 text-[#9A7844]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
-          Download Full PDF Catalog
-        </button>
-      </div>
+        <h2 class="font-serif-editorial text-3xl sm:text-4xl text-[#2C221E]">
+          Planning a Bulk Order? Let’s Talk Ingredients.
+        </h2>
+        <p class="text-sm sm:text-base text-[#5C4D44] max-w-xl mx-auto leading-relaxed">
+          Reach out directly on WhatsApp to discuss your occasion, custom ingredients, packaging, and volume pricing.
+        </p>
 
-      <div class="bg-white rounded-2xl border border-[#E2D3BC] overflow-hidden shadow-sm">
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse min-w-[560px]">
-            <thead>
-              <tr class="bg-[#F2E9DC] text-xs uppercase tracking-wider text-[#6B5B53] border-b border-[#E2D3BC]">
-                <th class="py-3.5 px-5 font-semibold">Category &amp; Popular Flavours</th>
-                <th class="py-3.5 px-5 font-semibold">MOQ</th>
-                <th class="py-3.5 px-5 font-semibold">Customisation Options</th>
-                <th class="py-3.5 px-5 font-semibold text-right">Action</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-[#EFE6D8] text-sm">
-              <tr class="hover:bg-[#FAF6F0]/70 transition">
-                <td class="py-4 px-5">
-                  <div class="font-medium text-[#2C221E]">Fudgy Brownie Boxes (Pack of 4 / 6 / 12)</div>
-                  <div class="text-xs text-[#7A685B] mt-0.5">Kunafa, Biscoff, Hazelnut, Caramel, Triple Chocolate</div>
-                </td>
-                <td class="py-4 px-5 font-medium text-[#2C221E] whitespace-nowrap">15 Boxes</td>
-                <td class="py-4 px-5 text-xs text-[#6B5B53]">Whole wheat / Nut-free / Branded ribbon</td>
-                <td class="py-4 px-5 text-right whitespace-nowrap">
-                  <button type="button" onclick="selectMenuItem('Fudgy Brownie Boxes (Kunafa / Biscoff / Triple Choc)')" class="text-xs font-medium text-[#9A7844] hover:text-[#2C221E] underline underline-offset-4">Customise →</button>
-                </td>
-              </tr>
-              <tr class="hover:bg-[#FAF6F0]/70 transition">
-                <td class="py-4 px-5">
-                  <div class="font-medium text-[#2C221E]">Classic, Whole Wheat &amp; Millet Cookies</div>
-                  <div class="text-xs text-[#7A685B] mt-0.5">Almond Florentines, Oats &amp; Coconut, Brownie Cookies, Chocochip</div>
-                </td>
-                <td class="py-4 px-5 font-medium text-[#2C221E] whitespace-nowrap">50 Units</td>
-                <td class="py-4 px-5 text-xs text-[#6B5B53]">Jaggery swap / Millet base / Gift jars</td>
-                <td class="py-4 px-5 text-right whitespace-nowrap">
-                  <button type="button" onclick="selectMenuItem('Classic, Whole Wheat & Millet Cookies')" class="text-xs font-medium text-[#9A7844] hover:text-[#2C221E] underline underline-offset-4">Customise →</button>
-                </td>
-              </tr>
-              <tr class="hover:bg-[#FAF6F0]/70 transition">
-                <td class="py-4 px-5">
-                  <div class="font-medium text-[#2C221E]">Layered Dessert Jars &amp; Cake Pops</div>
-                  <div class="text-xs text-[#7A685B] mt-0.5">Chocolate Truffle, Red Velvet, Blueberry, Mango, Oreo</div>
-                </td>
-                <td class="py-4 px-5 font-medium text-[#2C221E] whitespace-nowrap">50 Units</td>
-                <td class="py-4 px-5 text-xs text-[#6B5B53]">Theme colours / Custom stickers / Low sugar</td>
-                <td class="py-4 px-5 text-right whitespace-nowrap">
-                  <button type="button" onclick="selectMenuItem('Layered Dessert Jars & Cake Pops')" class="text-xs font-medium text-[#9A7844] hover:text-[#2C221E] underline underline-offset-4">Customise →</button>
-                </td>
-              </tr>
-              <tr class="hover:bg-[#FAF6F0]/70 transition">
-                <td class="py-4 px-5">
-                  <div class="font-medium text-[#2C221E]">Artisan Chocolates &amp; Festive Hampers</div>
-                  <div class="text-xs text-[#7A685B] mt-0.5">Dry-Fruit Dark, Coconut, Caramel, Assorted Brownie + Cookie Combos</div>
-                </td>
-                <td class="py-4 px-5 font-medium text-[#2C221E] whitespace-nowrap">25 Boxes</td>
-                <td class="py-4 px-5 text-xs text-[#6B5B53]">Logo sleeves / Custom gift notes / Mixed tiers</td>
-                <td class="py-4 px-5 text-right whitespace-nowrap">
-                  <button type="button" onclick="selectMenuItem('Artisan Chocolates & Festive Hampers')" class="text-xs font-medium text-[#9A7844] hover:text-[#2C221E] underline underline-offset-4">Customise →</button>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- THE STAR FEATURE: Dual-Track Guided Bulk Enquiry Builder -->
-    <section id="enquire" class="bg-[#EFE6D8] border-t border-[#DFD1BC] py-14 md:py-20">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6">
-        <div class="text-center max-w-2xl mx-auto mb-10">
-          <p class="text-xs uppercase tracking-[0.2em] text-[#8A6836] font-medium">Direct To Our Head Baker</p>
-          <h2 class="font-serif-editorial text-3xl sm:text-4xl text-[#2C221E] mt-1">Start Your Custom Bulk Enquiry</h2>
-          <p class="text-sm text-[#5C4D44] mt-2">
-            Tap your preferences below — then either <strong>continue directly on WhatsApp</strong> (pre-filled for you!) or <strong>submit the form</strong> for a callback / email quote.
-          </p>
-        </div>
-
-        <div class="bg-[#FAF6F0] rounded-3xl border border-[#DFD1BC] shadow-md p-5 sm:p-8 lg:p-10 space-y-8">
-          <!-- Step 1: Zero-Typing Tap Chips -->
-          <div class="space-y-6">
-            <div>
-              <label class="block text-xs font-semibold uppercase tracking-wider text-[#6B5B53] mb-2.5">1. Occasion</label>
-              <div id="occasion-chips" class="flex flex-wrap gap-2">
-                <button type="button" data-val="Corporate Gifting" class="occasion-chip chip-active px-4 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] transition">Corporate Gifting</button>
-                <button type="button" data-val="Party / Celebration" class="occasion-chip px-4 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] hover:border-[#B08D57] transition">Party / Celebration</button>
-                <button type="button" data-val="Cafe / B2B Supply" class="occasion-chip px-4 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] hover:border-[#B08D57] transition">Cafe / B2B Supply</button>
-                <button type="button" data-val="Festive Hampers" class="occasion-chip px-4 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] hover:border-[#B08D57] transition">Festive Hampers</button>
-              </div>
-            </div>
-
-            <div>
-              <label class="block text-xs font-semibold uppercase tracking-wider text-[#6B5B53] mb-2.5">2. Estimated Quantity</label>
-              <div id="qty-chips" class="flex flex-wrap gap-2">
-                <button type="button" data-val="15–50 units" class="qty-chip px-4 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] hover:border-[#B08D57] transition">15–50 units</button>
-                <button type="button" data-val="50–150 units" class="qty-chip chip-active px-4 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] transition">50–150 units</button>
-                <button type="button" data-val="150–500 units" class="qty-chip px-4 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] hover:border-[#B08D57] transition">150–500 units</button>
-                <button type="button" data-val="500+ units" class="qty-chip px-4 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] hover:border-[#B08D57] transition">500+ units</button>
-              </div>
-            </div>
-
-            <div>
-              <label class="block text-xs font-semibold uppercase tracking-wider text-[#6B5B53] mb-2.5">3. Ingredient &amp; Customisation Needs <span class="font-normal normal-case text-[#8A7460]">(select all that apply)</span></label>
-              <div id="pref-chips" class="flex flex-wrap gap-2">
-                <button type="button" data-val="100% Eggless" class="pref-chip chip-active-gold px-3.5 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] transition">100% Eggless</button>
-                <button type="button" data-val="Whole Wheat / Millet" class="pref-chip px-3.5 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] hover:border-[#B08D57] transition">Whole Wheat / Millet</button>
-                <button type="button" data-val="Jaggery / Low Sugar" class="pref-chip px-3.5 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] hover:border-[#B08D57] transition">Jaggery / Low Sugar</button>
-                <button type="button" data-val="Nut-Free / Allergy Care" class="pref-chip px-3.5 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] hover:border-[#B08D57] transition">Nut-Free / Allergy Care</button>
-                <button type="button" data-val="Custom Logo / Ribbons" class="pref-chip chip-active-gold px-3.5 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] transition">Custom Logo / Ribbons</button>
-                <button type="button" data-val="Sample Tasting Box" class="pref-chip px-3.5 py-2 rounded-full text-xs sm:text-sm border border-[#D8C7AE] bg-white text-[#2C221E] hover:border-[#B08D57] transition">Sample Tasting Box</button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Step 2: Essential Contact & Event Fields -->
-          <form id="bulk-form" class="space-y-4 pt-6 border-t border-[#E6DAC8]" onsubmit="handleFormSubmit(event)">
-            <div class="grid sm:grid-cols-2 gap-4">
-              <div>
-                <label for="f-name" class="block text-xs font-medium text-[#5C4D44] mb-1.5">Your Name <span class="text-[#9A7844]">*</span></label>
-                <input id="f-name" type="text" placeholder="e.g., Priya Sharma" oninput="updatePreview()" class="w-full rounded-xl bg-white border border-[#D8C7AE] focus:border-[#B08D57] focus:outline-none px-4 py-2.5 text-sm" />
-              </div>
-              <div>
-                <label for="f-phone" class="block text-xs font-medium text-[#5C4D44] mb-1.5">Phone / WhatsApp Number <span class="text-[#9A7844]">*</span></label>
-                <input id="f-phone" type="tel" placeholder="e.g., +91 98765 43210" oninput="updatePreview()" class="w-full rounded-xl bg-white border border-[#D8C7AE] focus:border-[#B08D57] focus:outline-none px-4 py-2.5 text-sm" />
-              </div>
-              <div>
-                <label for="f-date" class="block text-xs font-medium text-[#5C4D44] mb-1.5">Event / Delivery Date</label>
-                <input id="f-date" type="date" oninput="updatePreview()" class="w-full rounded-xl bg-white border border-[#D8C7AE] focus:border-[#B08D57] focus:outline-none px-4 py-2.5 text-sm" />
-              </div>
-              <div>
-                <label for="f-org" class="block text-xs font-medium text-[#5C4D44] mb-1.5">Company / Email <span class="text-[#8A7460] font-normal">(Optional — helpful for GST quotes)</span></label>
-                <input id="f-org" type="text" placeholder="e.g., Acme Tech / priya@acme.in" oninput="updatePreview()" class="w-full rounded-xl bg-white border border-[#D8C7AE] focus:border-[#B08D57] focus:outline-none px-4 py-2.5 text-sm" />
-              </div>
-            </div>
-
-            <div>
-              <label for="f-notes" class="block text-xs font-medium text-[#5C4D44] mb-1.5">Items, Flavour Ideas or Notes <span class="text-[#8A7460] font-normal">(Optional)</span></label>
-              <textarea id="f-notes" rows="2" placeholder="e.g., Interested in assorted brownie boxes (Biscoff + Hazelnut) with Diwali sleeve..." oninput="updatePreview()" class="w-full rounded-xl bg-white border border-[#D8C7AE] focus:border-[#B08D57] focus:outline-none px-4 py-2.5 text-sm"></textarea>
-            </div>
-
-            <!-- Live Pre-Filled WhatsApp Message Preview -->
-            <div class="rounded-2xl bg-[#EEF6F0] border border-[#C6E2CE] p-4">
-              <div class="flex items-center justify-between gap-2 mb-1.5">
-                <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1E7E45]">Live WhatsApp Message Preview (Auto-Composed)</span>
-                <button type="button" onclick="copyMessage()" class="text-[11px] font-medium text-[#1E7E45] hover:underline">Copy Text</button>
-              </div>
-              <p id="wa-preview" class="text-xs sm:text-sm text-[#244230] whitespace-pre-line leading-relaxed"></p>
-            </div>
-
-            <!-- Dual Action Exit Doors -->
-            <div class="grid sm:grid-cols-2 gap-3 pt-2">
-              <button type="button" onclick="sendViaWhatsApp()" class="w-full inline-flex items-center justify-center gap-2 bg-[#1E7E45] hover:bg-[#176537] text-white text-sm font-medium px-6 py-3.5 rounded-full transition shadow-sm">
-                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
-                Continue on WhatsApp →
-              </button>
-              <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-[#2C221E] hover:bg-[#41332D] text-[#FAF6F0] text-sm font-medium px-6 py-3.5 rounded-full transition shadow-sm">
-                Submit Form for Callback / Quote
-              </button>
-            </div>
-
-            <!-- Form Confirmation State -->
-            <div id="form-success" class="hidden rounded-2xl bg-white border border-[#B08D57] p-5 text-center space-y-2">
-              <div class="text-sm font-semibold text-[#2C221E]">✓ Enquiry Received — Thank You!</div>
-              <p class="text-xs text-[#6B5B53]">Our Head Baker will reach out within <strong>2 hours</strong> (10 AM – 8 PM IST) to talk through ingredients, flavours &amp; pricing. Need an urgent reply? Tap <strong>Continue on WhatsApp</strong> above.</p>
-            </div>
-          </form>
+        <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <button type="button" onclick="openDirectWhatsApp()" class="inline-flex items-center justify-center gap-2 bg-[#1E7E45] hover:bg-[#176537] text-white text-sm font-medium px-8 py-3.5 rounded-full transition shadow-sm">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+            Chat on WhatsApp →
+          </button>
+          <span class="text-xs text-[#6B5B53]">WhatsApp: <strong class="text-[#2C221E]">+91 98765 43210</strong> (Placeholder)</span>
         </div>
       </div>
     </section>
@@ -428,18 +249,18 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs">
       <div>
         <div class="font-serif-editorial text-lg text-[#FAF6F0]">Essence &amp; Flavours</div>
-        <div class="text-[#A89886] mt-1">100% Eggless Artisan Home Bakery · Bengaluru · FSSAI Reg. Placeholder</div>
+        <div class="text-[#A89886] mt-1">100% Eggless Artisan Home Bakery · Bengaluru · FSSAI Registered</div>
       </div>
       <div class="flex flex-wrap items-center gap-4 text-[#D9BC8C]">
         <span>WhatsApp: +91 98765 43210</span>
         <span>·</span>
-        <span>Hours: 10 AM – 8 PM IST</span>
+        <span>10 AM – 8 PM IST</span>
       </div>
     </div>
   </footer>
 
   <!-- Subtle Floating WhatsApp Pill -->
-  <button type="button" onclick="document.getElementById('enquire').scrollIntoView({behavior:'smooth'})" class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 bg-[#1E7E45] hover:bg-[#176537] text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-full shadow-lg transition">
+  <button type="button" onclick="openDirectWhatsApp()" class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 bg-[#1E7E45] hover:bg-[#176537] text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-full shadow-lg transition">
     <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Z"/></svg>
     Bulk Enquiry
   </button>
@@ -450,117 +271,12 @@
   <script>
     const PLACEHOLDER_WA_NUMBER = '919876543210';
 
-    const state = {
-      occasion: 'Corporate Gifting',
-      qty: '50–150 units',
-      prefs: new Set(['100% Eggless', 'Custom Logo / Ribbons'])
-    };
-
-    // Single-select chip bindings
-    document.querySelectorAll('.occasion-chip').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.occasion-chip').forEach(b => b.classList.remove('chip-active'));
-        btn.classList.add('chip-active');
-        state.occasion = btn.dataset.val;
-        updatePreview();
-      });
-    });
-
-    document.querySelectorAll('.qty-chip').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.qty-chip').forEach(b => b.classList.remove('chip-active'));
-        btn.classList.add('chip-active');
-        state.qty = btn.dataset.val;
-        updatePreview();
-      });
-    });
-
-    // Multi-select ingredient/customisation chips
-    document.querySelectorAll('.pref-chip').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const val = btn.dataset.val;
-        if (state.prefs.has(val)) {
-          state.prefs.delete(val);
-          btn.classList.remove('chip-active-gold');
-        } else {
-          state.prefs.add(val);
-          btn.classList.add('chip-active-gold');
-        }
-        updatePreview();
-      });
-    });
-
-    function selectOccasionAndScroll(val) {
-      document.querySelectorAll('.occasion-chip').forEach(b => {
-        b.classList.toggle('chip-active', b.dataset.val === val);
-      });
-      state.occasion = val;
-      updatePreview();
-      document.getElementById('enquire').scrollIntoView({ behavior: 'smooth' });
-    }
-
-    function selectMenuItem(itemText) {
-      const notesEl = document.getElementById('f-notes');
-      notesEl.value = `Interested in: ${itemText}`;
-      updatePreview();
-      document.getElementById('enquire').scrollIntoView({ behavior: 'smooth' });
-      showToast(`Selected "${itemText}" in your enquiry brief.`);
-    }
-
-    function buildWhatsAppMessage() {
-      const name = document.getElementById('f-name').value.trim();
-      const org = document.getElementById('f-org').value.trim();
-      const date = document.getElementById('f-date').value;
-      const notes = document.getElementById('f-notes').value.trim();
-      const prefs = state.prefs.size ? Array.from(state.prefs).join(', ') : 'Standard 100% Eggless';
-
-      let lines = [
-        `Hi Essence & Flavours! I'd love to discuss a custom bulk order:`,
-        `• Occasion: ${state.occasion}`,
-        `• Quantity: ${state.qty}`,
-        `• Ingredients / Customisation: ${prefs}`
-      ];
-      if (date) lines.push(`• Target Date: ${date}`);
-      if (name || org) lines.push(`• From: ${[name, org].filter(Boolean).join(' — ')}`);
-      if (notes) lines.push(`• Notes: ${notes}`);
-      lines.push(`Could we talk through ingredients, flavours & bulk pricing?`);
-      return lines.join('\n');
-    }
-
-    function updatePreview() {
-      document.getElementById('wa-preview').textContent = buildWhatsAppMessage();
-    }
-
-    function sendViaWhatsApp() {
-      const msg = encodeURIComponent(buildWhatsAppMessage());
-      const url = `https://wa.me/${PLACEHOLDER_WA_NUMBER}?text=${msg}`;
-      window.open(url, '_blank', 'noopener');
-      showToast('Opening WhatsApp with your structured bulk brief pre-filled!');
-    }
-
     function openDirectWhatsApp() {
-      const msg = encodeURIComponent("Hi Essence & Flavours! I'm exploring a custom bulk order and would love to discuss ingredients and options.");
+      const msg = encodeURIComponent(
+        "Hi Essence & Flavours! I'd like to enquire about a custom bulk order (Event / Quantity / Ingredient preferences):"
+      );
       window.open(`https://wa.me/${PLACEHOLDER_WA_NUMBER}?text=${msg}`, '_blank', 'noopener');
-      showToast('Opening direct WhatsApp chat (placeholder number).');
-    }
-
-    function copyMessage() {
-      if (navigator.clipboard) {
-        navigator.clipboard.writeText(buildWhatsAppMessage());
-      }
-      showToast('WhatsApp brief copied to clipboard!');
-    }
-
-    function handleFormSubmit(e) {
-      e.preventDefault();
-      const name = document.getElementById('f-name').value.trim();
-      const phone = document.getElementById('f-phone').value.trim();
-      if (!name || !phone) {
-        showToast('Please enter your Name and Phone / WhatsApp number so we can call you back.');
-        return;
-      }
-      document.getElementById('form-success').classList.remove('hidden');
-      showToast('Enquiry submitted! (Demo mode — connect Formspree / Google Sheets in production.)');
+      showToast('Opening WhatsApp with a pre-filled bulk enquiry prompt (placeholder number).');
     }
 
     let toastTimer;
@@ -569,10 +285,8 @@
       el.textContent = text;
       el.classList.remove('hidden');
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => el.classList.add('hidden'), 3600);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 3200);
     }
-
-    updatePreview();
   </script>
 </body>
 </html>
